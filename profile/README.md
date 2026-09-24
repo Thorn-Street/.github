@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> TODO - UPDATE THIS DOC TO NEW THORN STREET INFO
+
 # Thorn Street Company LLC
 
 **Geospatial data infrastructure for the quiet businesses of the world.**
