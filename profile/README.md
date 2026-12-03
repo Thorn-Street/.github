@@ -1,31 +1,27 @@
-> [!IMPORTANT]
-> TODO - UPDATE THIS DOC TO NEW THORN STREET INFO
-
 # Thorn Street, Inc.
 
-**Geospatial data infrastructure for the quiet businesses of the world.**
+**Mapping made easy.**
+
+Thorn Street builds Leif, an AI agent that does GIS. Ask about any place in plain language, and Leif sources the data, runs the analysis, and builds professional-grade maps.
+
+## Leif
+
+- **Leif.** Quick answers to everyday questions about listings, parcels and markets. Ask, look at the map, and ask again.
+- **Leif Voyager.** Multi-step analysis and client-ready reports, with every step and source shown.
+
+## How it works
+
+- **The math is done, not guessed.** Leif plans the analysis, but every number comes from running real tools on real data, such as flood, wildfire, wind, sea-level rise, terrain and routing models.
+- **See where every answer came from.** Every figure links to its source record, and every step is logged.
+- **Maps you can chat with.** Every insight and follow-up is a question away, and published maps stay current.
+- **Put it on repeat.** Say what you want checked and when, and Leif runs it on a schedule.
+- **Ends with something you can send.** Site memos, briefs, CSVs and GeoJSON.
+
+## Get in touch
+
+- **Website:** [thornstreet.com](https://thornstreet.com)
+- **Email:** contact@thornstreet.com
 
 ---
 
-## About
-
-Thorn Street is a geospatial engineering firm specializing in spatial data infrastructure, spatial databases, and production GIS applications. The company designs and builds systems for organizations that depend on location data, including data sourcing, pipelines, database architecture, spatial analysis, routing, and custom software applications.
-
-Engineering-first, platform-agnostic, and focused on bringing rigorous spatial systems to underserved operational businesses.
-
-## What we do
-
-- **Data Sourcing & Acquisition** — identifying the right source for the question, vendor coordination, validation, and QA
-- **Pipelines & Infrastructure** — spatial database design, ETL pipelines, GIS integrations, automated QA/QC
-- **Analysis & Intelligence** — spatial analysis, risk and portfolio modeling, natural language queries over structured data
-- **Maps, Dashboards & Delivery** — interactive web maps, dashboards, APIs, and clean dataset handoffs
-
-
-## Contact
-
-- **Website** — [thornstreet.com](https://thornstreet.com)
-- **Email** — contact@thornstreet.com
-
----
-
-Thorn Street Company LLC · San Diego, CA · Est. 2025
+Thorn Street, Inc. · San Diego, CA · Est. 2026
